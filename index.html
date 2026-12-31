@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> <!---- head: Sayfanın ayarlarının bulunduğu bölüm.-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Quiz About Me: Christmas Edition</title> <!--- title: Tarayıcı sekmesinde görünen isim.-->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body> <!--- body: Kullanıcının ekranda gördüğü içerik.-->
+<div id="startScreen">
+    <h1>Beni ne kadar iyi tanıyosun?</h1>
+    <input type="text" size = "50" style ="height: 50px" style="border-radius:50px" id="playerName" placeholder="Ben sana nasıl sesleniyorum?">
+    <button onclick="startQuiz()">Start Quiz</button>
+    <button onclick="viewTree()">View Christmas Tree 🎄</button>
+</div>
+<div class="quiz" id="quizScreen">
+    <h1>Bakalım beni ne kadar iyi tanıyosun?!</h1>
+    <p id="counter"></p>
+
+    <div class="progress">
+        <div id="progressBar"></div>    
+    </div>
+    <p id="counter"></p>
+    <p id="question"></p>
+
+    <button id="option0" onclick="checkAnswer(0)"></button>
+    <button id="option1" onclick="checkAnswer(1)"></button>
+
+    <p id="feedback"></p>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="script.js"></script>
+</div>
+<div id="resultScreen">
+    <h1>Sonucun!</h1>
+    <p id="finalScore"></p>
+    <p id="resultMessage"></p>
+    <div class="tree">
+        <img src="Subject.png" alt="xmas tree">
+        <div id="leaderboard"></div>
+    </div>
+</div>
+</body>
+</html>
